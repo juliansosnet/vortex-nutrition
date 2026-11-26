@@ -121,7 +121,7 @@ function finalizar(){
  const itens=carrinho.map(p=>`${p.nome} x${p.qtd} - ${dinheiro(p.preco*p.qtd)}`).join("\n");
  const total=dinheiro(carrinho.reduce((s,p)=>s+p.preco*p.qtd,0));
  const mensagem=`Olá! Quero fazer um pedido na VORTEX NUTRITION.\n\nNome: ${nome}\nWhatsApp: ${telefone}\nEndereço: ${endereco}\n\n${itens}\n\nTotal: ${total}`;
- alert("Pedido preparado! A integração com WhatsApp será configurada na próxima etapa.");
+ window.open("https://wa.me/5551995227493?text="+encodeURIComponent(mensagem),"_blank");
  console.log(mensagem);
 }
 mostrarProdutos();
